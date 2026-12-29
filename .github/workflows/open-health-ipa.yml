@@ -19,7 +19,7 @@ on:
         description: GitHub macOS image
         type: choice
         default: macos-15
-        options: [macos-15, macos-26, macos-latest]
+        options: [macos-15, macos-26, macos-latest, macos-15-intel]
   push:
     branches: [claude/sleepy-mccarthy-hwlbz6]
     paths: [.github/workflows/open-health-ipa.yml]
